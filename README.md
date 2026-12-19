@@ -3,7 +3,7 @@
 Personal portfolio of **Vishal Gajanan Chavhan**, Full Stack Developer based in Pune, India.
 B.Sc. Computer Science (Indira College of Commerce and Science, Pune, 2026, CGPA 8.52/10).
 
-**Live:** https://vishal-portfolio.vishal428172.workers.dev
+**Live:** https://vishalchavhan.info
 
 ## What's inside
 
