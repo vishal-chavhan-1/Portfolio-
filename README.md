@@ -1,6 +1,6 @@
 # Vishal G. Chavhan — Portfolio
 
-Personal portfolio of **Vishal Gajanan Chavhan**, Full Stack Developer based in Pune, India.
+Personal portfolio of **Vishal Gajanan Chavhan**, backend / AI engineer based in Pune, India.
 B.Sc. Computer Science (Indira College of Commerce and Science, Pune, 2026, CGPA 8.52/10).
 
 **Live:** https://vishalchavhan.info
@@ -10,8 +10,8 @@ B.Sc. Computer Science (Indira College of Commerce and Science, Pune, 2026, CGPA
 - Hero with loader, custom cursor and magnetic buttons
 - About — Maharashtra map with city labels and a pin on Pune
 - Life Chronometer — live age counter
-- Works — horizontal scroll: [Swarify](https://swarify.vishalchavhan.info), [Pharma Nexus](https://github.com/vishal-chavhan-1/pharma-nexus), NFC patent applications
-- Skills & Expertise timeline — backend, frontend, cloud & tools
+- Works — horizontal scroll: [RAG Pipeline](https://rag-pipeline.vishalchavhan.info), [LLM Gateway](https://llm-gateway.vishalchavhan.info), [Swarify](https://swarify.vishalchavhan.info), [Pharma Nexus](https://pharma-nexus.vishalchavhan.info), NFC patent applications
+- Skills & Expertise timeline — backend, AI engineering, cloud & tools
 - Proof of Learning — certifications and education
 - Contact — GitHub, LinkedIn, email, WhatsApp, downloadable resume
 
