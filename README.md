@@ -20,6 +20,21 @@ B.Sc. Computer Science (Indira College of Commerce and Science, Pune, 2026, CGPA
 HTML, CSS (Tailwind), JavaScript, GSAP + ScrollTrigger, Lenis smooth scroll, Remix Icons.
 Deployed on Cloudflare Workers (static assets). Single-file build: images and the resume PDF are embedded in `public/index.html`, so the whole site ships as one HTML file.
 
+## How it's built
+
+Single static file (`public/index.html`) — no build step, no framework.
+Sections (loader, hero, about/map, chronometer, horizontal-scroll works,
+skills timeline, certifications, contact) are marked with HTML comments.
+Motion is GSAP + ScrollTrigger with Lenis smooth scroll; images and the
+resume PDF are embedded so the whole site ships as one file. Design
+choices and trade-offs: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+
+## Limitations
+
+Embedded assets make the HTML ~480 KB with no per-asset caching, Tailwind
+compiles in the browser, and content updates mean editing markup by hand —
+acceptable for a personal portfolio, not a team site.
+
 ## Run locally
 
 ```bash
